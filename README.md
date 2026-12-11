@@ -1,7 +1,7 @@
 # Lern-Periode 5 / 6 / 7 / 8
 
 - Name: Damjan Krstic
-- Zeitraum: 11.12.2026 – 18.01.2027
+- Zeitraum: 02.10.2026 – 09.12.26
 
 ## Grob-Planung
 
